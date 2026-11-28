@@ -60,7 +60,7 @@ lens:
     name: inference-stack-lens-connection
     key: LITELLM_LENS_SERVICE_TOKEN
   image:
-    digest: sha256:b9c572dbec3d293c46cbec0d0d968125d63e0cda2cabc254e56d405c805c9496
+    digest: sha256:257e148ac9f5d639cdf22bcd4a833d2774d3dd3a63c1c011e7f2d6d7d73a0b35
 
 prometheus:
   alertmanager:
