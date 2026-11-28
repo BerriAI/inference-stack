@@ -124,7 +124,7 @@ services:
       - "127.0.0.1:3000:3000"
 
   lens:
-    image: ghcr.io/berriai/lens:0.5.0@sha256:b9c572dbec3d293c46cbec0d0d968125d63e0cda2cabc254e56d405c805c9496
+    image: ghcr.io/berriai/lens:0.6.0@sha256:257e148ac9f5d639cdf22bcd4a833d2774d3dd3a63c1c011e7f2d6d7d73a0b35
     environment:
       LENS_MODE: standalone
       LENS_PUBLIC_URL: ${LENS_PUBLIC_URL:-http://localhost:4318}
