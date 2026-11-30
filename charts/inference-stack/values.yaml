@@ -61,6 +61,8 @@ lens:
     key: LITELLM_LENS_SERVICE_TOKEN
   image:
     digest: sha256:b9c572dbec3d293c46cbec0d0d968125d63e0cda2cabc254e56d405c805c9496
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.11.6.4@sha256:75d29438e179971ced4dddf72e3afcf04a45862e98b51b7bb2017b76075155ee
 
 prometheus:
   alertmanager:
